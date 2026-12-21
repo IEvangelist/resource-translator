@@ -76,14 +76,14 @@
     "@types/xml2js": "^0.4.14",
     "@typescript/native": "npm:typescript@^7.0.2",
     "esbuild": "^0.28.2",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "globals": "^17.15.0",
     "jest": "^30.5.2",
     "jest-junit": "^17.0.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "ts-jest": "^29.4.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   }
 }
